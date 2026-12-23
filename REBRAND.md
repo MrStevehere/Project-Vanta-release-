@@ -1,7 +1,5 @@
 # Project Vanta — Rebrand Notes
 
-This tree is a full rebrand of ALXS-RL-Mod (GPL-3.0-or-later) to **Project Vanta**.
-
 ## What changed
 - Product name, window title, package names → Project Vanta / project-vanta
 - Identifier → `com.projectvanta.mod`
@@ -9,9 +7,13 @@ This tree is a full rebrand of ALXS-RL-Mod (GPL-3.0-or-later) to **Project Vanta
 - All icons replaced with the Project Vanta logo
 - GitHub / website URLs set to placeholders (`yourname/Project-Vanta`) — edit them
 
-## Original project
-Original work © ALXS, licensed under GPL-3.0-or-later.  
-See `LICENSE`. You must keep the license and copyright notices when distributing.
+## Project 
+Inspiration-Contributors
+ALXS-RL-MOD: CREDITS
+RocketSwap: UI inspiration 
+Shift: Functionality method 
+Bakkesmod: CREDITS
+AlphaConsole: CREDITS 
 
 ## Next steps for you
 1. Replace `yourname` in URLs with your actual GitHub username / org.
