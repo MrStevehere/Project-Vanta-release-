@@ -13,11 +13,11 @@ team color palettes, a custom ball, Workshop maps, presets and a live match trac
 ![Windows](https://img.shields.io/badge/platform-Windows%20(Epic%20Games)-0a0f1f)
 ![Built with Tauri](https://img.shields.io/badge/built%20with-Tauri%202-24c8db)
 
-[**Download**](https://github.com/yourname/Project-Vanta/releases/latest) ·
-[Website](https://yourname.github.io/Project-Vanta/) ·
+[**Download**](https://github.com/MrStevehere/Project-Vanta/releases/latest) ·
+[Website](https://MrStevehere.github.io/Project-Vanta/) ·
 [Français](README.fr.md)
 
-<img src="docs/media/hybrid-paint.jpg" alt="Rocket League Octane with a custom full-color decal: painted zones take the player's colors, the rest keeps the image's own colors" width="820" />
+<img src="docs/media/project-vanta-home.jpg" alt="Project Vanta home dashboard" width="820" />
 
 </div>
 
@@ -41,7 +41,7 @@ can be undone in one click.
 | **BakkesMod import** | Bring your Workshop maps, AlphaConsole decal packs and balls into the app, converted to real-color decals if you want. |
 | **Safe by design** | Backups for every file, "restore the stock game" in one click, automatic rebuild after game updates, auto-updates of the app itself. |
 
-<img src="docs/media/hybrid-sticker.jpg" alt="Custom decal preview in Rocket League's garage" width="820" />
+<img src="docs/media/project-vanta-tracker.jpg" alt="Project Vanta match tracker" width="820" />
 
 ## How it works
 
