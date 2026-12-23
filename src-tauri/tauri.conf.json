@@ -76,9 +76,9 @@
   "plugins": {
     "updater": {
       "endpoints": [
-        "https://github.com/yourname/Project-Vanta/releases/latest/download/latest.json"
+        "https://github.com/MrStevehere/Project-Vanta/releases/latest/download/latest.json"
       ],
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDBEMEQxRjVCNDZCRDUwQkYKUldTL1VMMUdXeDhORFhxN3NwVFZaUVBmakpNZUs1OEIzRzdhekNYaXROTlpsRE5DSHkyaE1qbGsK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDJFMEREQjI3Q0IyM0MwNDMKUldSRHdDUExKOXNOTG1FV3duQmF1ODQwc3h2ZWJhU0cxUDl2d3lpUmR1dDdmU2VsOE9sUnpzdkUK",
       "windows": {
         "installMode": "passive"
       }
