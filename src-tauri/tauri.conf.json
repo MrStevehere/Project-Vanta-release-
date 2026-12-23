@@ -47,7 +47,7 @@
     "targets": [
       "nsis"
     ],
-    "createUpdaterArtifacts": false,
+    "createUpdaterArtifacts": true,
     "category": "Game",
     "shortDescription": "Rocket League customisation — file-based, injection-free",
     "longDescription": "Item swaps, colour palettes, custom decals, map library, presets and a live match tracker for Rocket League. Everything works on game files and the official Stats API: no injection, no traffic interception, no certificates.",
@@ -76,7 +76,7 @@
   "plugins": {
     "updater": {
       "endpoints": [
-        "https://github.com/MrStevehere/Project-Vanta/releases/latest/download/latest.json"
+        "https://github.com/MrStevehere/Project-Vanta-release-/releases/latest/download/latest.json"
       ],
       "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDJFMEREQjI3Q0IyM0MwNDMKUldSRHdDUExKOXNOTG1FV3duQmF1ODQwc3h2ZWJhU0cxUDl2d3lpUmR1dDdmU2VsOE9sUnpzdkUK",
       "windows": {
