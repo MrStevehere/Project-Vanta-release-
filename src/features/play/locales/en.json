@@ -1,0 +1,40 @@
+{
+  "eyebrow": "Arena",
+  "title": "Play",
+  "subtitle": "Start Rocket League online with Easy Anti-Cheat, or offline with your mods and custom maps.",
+  "launch": {
+    "notInstalled": "Rocket League not found — set its folder in Settings",
+    "alreadyRunning": "The game is already running",
+    "started": "Rocket League is starting",
+    "viaLauncher": "Launch requested from your game launcher",
+    "eacHint": "Online with Easy Anti-Cheat.",
+    "offlineHint": "Offline, without EAC: mods and custom maps are active.",
+    "footnote": "This app never injects anything into the game and never touches its network traffic.",
+    "eac": {
+      "badge": "EAC on",
+      "title": "Play online",
+      "viaEpic": "Starts through the Epic Games launcher, with Easy Anti-Cheat and your online account.",
+      "viaSteam": "Starts through Steam, with Easy Anti-Cheat and your online account.",
+      "direct": "Starts the EAC build of the game directly.",
+      "p1": "Ranked, casual, tournaments",
+      "p2": "Item swaps, palette and decals stay visible to you only",
+      "p3": "Custom maps can stay installed: they only replace a Labs arena on your PC",
+      "cta": "Launch online",
+      "mapNote": "Custom map \"{{name}}\" stays installed: it only replaces a Labs arena on your PC."
+    },
+    "offline": {
+      "badge": "EAC off",
+      "title": "Offline & modding",
+      "description": "Starts the game without Easy Anti-Cheat: custom maps, free play and offline tools.",
+      "p1": "Custom maps in the Labs arena",
+      "p2": "BakkesMod works in this mode only",
+      "p3": "No online matchmaking",
+      "cta": "Launch offline",
+      "viaEpic": "Opens the Epic Games Launcher: start the game with \"Launch without Anti-Cheat\" (⋯ next to Rocket League). Custom maps, free play and offline tools."
+    },
+    "epicNoEac": {
+      "title": "Start it from Epic",
+      "hint": "In the Epic Games Launcher, click ⋯ next to Rocket League, then \"Launch without Anti-Cheat\". Epic only allows the no-EAC mode from there."
+    }
+  }
+}

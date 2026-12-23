@@ -1,0 +1,139 @@
+{
+  "eyebrow": "Stats",
+  "title": "Tracker",
+  "subtitle": "Ton bilan de session et le match en direct, via la Stats API officielle du jeu : rien n'est injecté.",
+  "connection": {
+    "idle": "Jeu fermé",
+    "connecting": "Connexion…",
+    "connected": "En direct",
+    "unreachable": "Ne répond pas",
+    "off": "Stats API désactivée",
+    "waiting": "En attente du jeu"
+  },
+  "setup": {
+    "title": "Réglages du tracker",
+    "statsApi": "Stats API",
+    "statsOn": "Activée dans le fichier de réglages du jeu. Redémarre le jeu s'il était lancé.",
+    "statsOff": "Le flux de données de match intégré au jeu (désactivé par défaut).",
+    "noConfig": "Lance Rocket League une fois pour qu'il crée son dossier de configuration.",
+    "overlay": "Overlay en jeu",
+    "overlayHint": "Petite fenêtre toujours au premier plan avec ta session et le score en direct. Déplace-la où tu veux.",
+    "restartGame": "Le jeu ne répond pas : redémarre Rocket League pour qu'il lise le nouveau réglage.",
+    "iniPath": "Fichier :"
+  },
+  "session": {
+    "title": "Session",
+    "reset": "Nouvelle session",
+    "winRate": "{{rate}} % de victoires",
+    "noMatches": "Aucun match",
+    "noStreak": "Pas de série",
+    "winStreak_one": "{{count}} victoire d'affilée",
+    "winStreak_other": "{{count}} victoires d'affilée",
+    "lossStreak_one": "{{count}} défaite d'affilée",
+    "lossStreak_other": "{{count}} défaites d'affilée",
+    "timeline": "Matchs",
+    "timelineEmpty": "Les matchs terminés apparaissent ici quand le tracker est connecté.",
+    "since": "commencée {{when}}",
+    "unavailable": "Session indisponible",
+    "trackerOff": "La Stats API est désactivée : les matchs ne sont pas enregistrés.",
+    "trackerOffAction": "L'activer"
+  },
+  "live": {
+    "blue": "Bleu",
+    "orange": "Orange",
+    "you": "Toi",
+    "live": "Direct",
+    "replay": "Ralenti"
+  },
+  "result": {
+    "win": "Vict.",
+    "loss": "Déf.",
+    "unknown": "Quitté"
+  },
+  "stats": {
+    "score": "Score",
+    "goals": "Buts",
+    "assists": "Passes",
+    "saves": "Arrêts",
+    "shots": "Tirs",
+    "mvps": "MVP",
+    "bestStreak": "Meilleure série",
+    "avgScore": "Score moyen",
+    "demos": "Démolitions"
+  },
+  "overlay": {
+    "session": "Session",
+    "streak_one": "{{count}} d'affilée",
+    "streak_other": "{{count}} d'affilée",
+    "noStreak": "—",
+    "waiting": "En attente d'un match…",
+    "notConnected": "Tracker non connecté"
+  },
+  "tabs": {
+    "session": "Session",
+    "settings": "Réglages",
+    "stats": "Stats"
+  },
+  "history": {
+    "empty": "Aucun match enregistré pour l'instant",
+    "emptyHint": "Chaque match terminé avec le tracker actif est enregistré ici (Stats API, rien ne quitte ton PC).",
+    "source": "Tes matchs enregistrés par le tracker, gardés uniquement sur ton PC.",
+    "period": "Période",
+    "periods": {
+      "7d": "7 jours",
+      "30d": "30 jours",
+      "90d": "90 jours",
+      "all": "Tout"
+    },
+    "allPlaylists": "Toutes les playlists",
+    "playlistId": "Playlist {{id}}",
+    "playlists": {
+      "1": "Duel",
+      "2": "Doubles",
+      "3": "Standard",
+      "4": "Chaos",
+      "6": "Match privé",
+      "10": "Duel classé",
+      "11": "Doubles classé",
+      "13": "Standard classé",
+      "15": "Snow Day",
+      "17": "Hoops",
+      "18": "Rumble",
+      "22": "Tournoi",
+      "23": "Dropshot",
+      "27": "Hoops classé",
+      "28": "Rumble classé",
+      "29": "Dropshot classé",
+      "30": "Snow Day classé",
+      "34": "Tournoi"
+    },
+    "noneInFilter": "Aucun match sur cette période / playlist.",
+    "matches": "Matchs",
+    "winRate": "Victoires",
+    "record": "Victoires–défaites",
+    "recordHint": "{{wins}} V · {{losses}} D",
+    "bestStreak": "Meilleure série",
+    "avgScore": "Score moyen",
+    "avgGoals": "Buts / match",
+    "avgSaves": "Arrêts / match",
+    "mvps": "MVP",
+    "perDay": "Résultats par jour",
+    "perWeek": "Résultats par semaine",
+    "wins": "victoires",
+    "losses": "défaites",
+    "form_one": "Score, moyenne du dernier match",
+    "form_other": "Score, moyenne des {{count}} derniers matchs",
+    "rollingAverage_one": "moyenne (dernier match)",
+    "rollingAverage_other": "moyenne ({{count}} derniers)",
+    "matchScore": "ce match",
+    "byArena": "Par arène",
+    "byDayPart": "Par moment de la journée",
+    "dayParts": {
+      "night": "Nuit (0–6 h)",
+      "morning": "Matin (6–12 h)",
+      "afternoon": "Après-midi (12–18 h)",
+      "evening": "Soir (18–24 h)"
+    },
+    "bestSessions": "Meilleures sessions"
+  }
+}

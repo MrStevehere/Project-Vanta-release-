@@ -1,0 +1,139 @@
+{
+  "eyebrow": "Stats",
+  "title": "Tracker",
+  "subtitle": "Your session record and the live match, from the game's own Stats API: nothing is injected.",
+  "connection": {
+    "idle": "Game closed",
+    "connecting": "Connecting…",
+    "connected": "Live",
+    "unreachable": "Not answering",
+    "off": "Stats API off",
+    "waiting": "Waiting for the game"
+  },
+  "setup": {
+    "title": "Tracker setup",
+    "statsApi": "Stats API",
+    "statsOn": "Enabled in your game settings file. Restart the game if it was running.",
+    "statsOff": "The game's built-in match data feed (off by default).",
+    "noConfig": "Launch Rocket League once so it creates its user config folder.",
+    "overlay": "In-game overlay",
+    "overlayHint": "Small always-on-top window with your session and live score. Drag it anywhere.",
+    "restartGame": "The game does not answer: restart Rocket League so it reads the new setting.",
+    "iniPath": "File:"
+  },
+  "session": {
+    "title": "Session",
+    "reset": "New session",
+    "winRate": "{{rate}}% wins",
+    "noMatches": "No match yet",
+    "noStreak": "No streak",
+    "winStreak_one": "{{count}} win in a row",
+    "winStreak_other": "{{count}} wins in a row",
+    "lossStreak_one": "{{count}} loss in a row",
+    "lossStreak_other": "{{count}} losses in a row",
+    "timeline": "Matches",
+    "timelineEmpty": "Finished matches appear here while the tracker is connected.",
+    "since": "started {{when}}",
+    "unavailable": "Session unavailable",
+    "trackerOff": "The Stats API is off: matches are not recorded.",
+    "trackerOffAction": "Turn it on"
+  },
+  "live": {
+    "blue": "Blue",
+    "orange": "Orange",
+    "you": "You",
+    "live": "Live",
+    "replay": "Replay"
+  },
+  "result": {
+    "win": "Win",
+    "loss": "Loss",
+    "unknown": "Left"
+  },
+  "stats": {
+    "score": "Score",
+    "goals": "Goals",
+    "assists": "Assists",
+    "saves": "Saves",
+    "shots": "Shots",
+    "mvps": "MVP",
+    "bestStreak": "Best streak",
+    "avgScore": "Avg. score",
+    "demos": "Demos"
+  },
+  "overlay": {
+    "session": "Session",
+    "streak_one": "{{count}} in a row",
+    "streak_other": "{{count}} in a row",
+    "noStreak": "—",
+    "waiting": "Waiting for a match…",
+    "notConnected": "Tracker not connected"
+  },
+  "tabs": {
+    "session": "Session",
+    "settings": "Settings",
+    "stats": "Stats"
+  },
+  "history": {
+    "empty": "No match recorded yet",
+    "emptyHint": "Every match you finish with the tracker on is recorded here (Stats API, nothing leaves your PC).",
+    "source": "Your matches recorded by the tracker, stored on your PC only.",
+    "period": "Period",
+    "periods": {
+      "7d": "7 days",
+      "30d": "30 days",
+      "90d": "90 days",
+      "all": "All"
+    },
+    "allPlaylists": "All playlists",
+    "playlistId": "Playlist {{id}}",
+    "playlists": {
+      "1": "Duel",
+      "2": "Doubles",
+      "3": "Standard",
+      "4": "Chaos",
+      "6": "Private match",
+      "10": "Ranked Duel",
+      "11": "Ranked Doubles",
+      "13": "Ranked Standard",
+      "15": "Snow Day",
+      "17": "Hoops",
+      "18": "Rumble",
+      "22": "Tournament",
+      "23": "Dropshot",
+      "27": "Ranked Hoops",
+      "28": "Ranked Rumble",
+      "29": "Ranked Dropshot",
+      "30": "Ranked Snow Day",
+      "34": "Tournament"
+    },
+    "noneInFilter": "No match in this period / playlist.",
+    "matches": "Matches",
+    "winRate": "Win rate",
+    "record": "Wins–losses",
+    "recordHint": "{{wins}} W · {{losses}} L",
+    "bestStreak": "Best streak",
+    "avgScore": "Avg. score",
+    "avgGoals": "Avg. goals",
+    "avgSaves": "Avg. saves",
+    "mvps": "MVP",
+    "perDay": "Results per day",
+    "perWeek": "Results per week",
+    "wins": "wins",
+    "losses": "losses",
+    "form_one": "Score, average of the last match",
+    "form_other": "Score, average of the last {{count}} matches",
+    "rollingAverage_one": "average (last match)",
+    "rollingAverage_other": "average (last {{count}})",
+    "matchScore": "this match",
+    "byArena": "By arena",
+    "byDayPart": "By time of day",
+    "dayParts": {
+      "night": "Night (0–6 h)",
+      "morning": "Morning (6–12 h)",
+      "afternoon": "Afternoon (12–18 h)",
+      "evening": "Evening (18–24 h)"
+    },
+    "bestSessions": "Best sessions"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "eyebrow": "Garage",
+  "title": "Swaps d'items",
+  "subtitle": "Équipe en jeu un item que tu possèdes et vois n'importe quel autre à sa place. Construit à partir de tes propres fichiers du jeu — rien n'est téléchargé.",
+  "refresh": "Rescanner le jeu",
+  "refreshHint": "Reconstruire le catalogue depuis ton dossier Rocket League",
+  "catalogStats": "{{items}} items trouvés dans ton install · {{missing}} absents du disque",
+  "steps": {
+    "label": "Étape de sélection",
+    "owned": "1 · Item que tu possèdes",
+    "wanted": "2 · Item que tu veux"
+  },
+  "searchPlaceholder": "Rechercher dans {{slot}}…",
+  "resultCount_one": "{{count}} item",
+  "resultCount_other": "{{count}} items",
+  "filters": {
+    "bodyAuto": "Compatible avec ma voiture",
+    "bodyAll": "Toutes les voitures",
+    "bodyUniversal": "Universels uniquement"
+  },
+  "empty": {
+    "title": "Aucun item ne correspond",
+    "description": "Essaie une autre recherche ou un autre filtre de voiture."
+  },
+  "slots": {
+    "title": "Emplacements",
+    "body": "Carrosseries",
+    "decal": "Decals",
+    "wheels": "Roues",
+    "boost": "Boosts",
+    "topper": "Chapeaux",
+    "antenna": "Antennes",
+    "goalExplosion": "Explosions de but",
+    "trail": "Traînées",
+    "paintFinish": "Finitions de peinture"
+  },
+  "composer": {
+    "owned": "Tu équipes",
+    "wanted": "Tu vois",
+    "ownedEmpty": "Choisis un item que tu possèdes",
+    "wantedEmpty": "Choisis l'item que tu veux",
+    "ownedHint": "Équipe celui-ci en jeu",
+    "wantedHint": "Affiché à sa place",
+    "apply": "Appliquer le swap",
+    "update": "Mettre à jour le swap",
+    "unchanged": "Déjà appliqué",
+    "editingNote": "Modification de ton swap actif : choisis un autre item pour le remplacer."
+  },
+  "paint": {
+    "title": "Peinture",
+    "none": "Sans peinture",
+    "crimson": "Cramoisi",
+    "lime": "Citron vert",
+    "black": "Noir",
+    "orange": "Orange",
+    "skyBlue": "Bleu ciel",
+    "cobalt": "Cobalt",
+    "saffron": "Safran",
+    "grey": "Gris",
+    "pink": "Rose",
+    "forestGreen": "Vert forêt",
+    "purple": "Violet",
+    "titaniumWhite": "Blanc titane",
+    "keptNote": "Sans peinture ni couleur, l'item affiché garde la peinture de l'item que tu possèdes.",
+    "burntSienna": "Terre de Sienne",
+    "gold": "Or",
+    "roseGold": "Or rose",
+    "whiteGold": "Or blanc",
+    "onyx": "Onyx",
+    "platinum": "Platine",
+    "glow": "{{name}} lumineux"
+  },
+  "grid": {
+    "swapped": "Swappé",
+    "sharedHint": "Partage son fichier de jeu avec d'autres variantes : le swapper les affecte aussi.",
+    "lockedHint": "Chiffré avec une clé absente de keys.txt : il ne peut pas encore servir dans un swap.",
+    "locked": "Clé manquante"
+  },
+  "history": {
+    "open": "Historique",
+    "title": "Historique des swaps",
+    "description": "Tout ce qui a été appliqué, restauré ou reconstruit après une mise à jour du jeu.",
+    "empty": "Rien pour l'instant",
+    "on": "sur {{owned}}",
+    "kind": {
+      "applied": "Appliqué",
+      "restored": "Restauré",
+      "reapplied": "Reconstruit",
+      "dropped": "Abandonné"
+    }
+  },
+  "integrity": {
+    "updatedTitle": "Rocket League a été mis à jour",
+    "revertedTitle": "Le jeu a remis certains fichiers d'origine",
+    "description_one": "{{count}} fichier modifié a été remis d'origine. Concerné : {{features}}.",
+    "description_other": "{{count}} fichiers modifiés ont été remis d'origine. Concernés : {{features}}.",
+    "reapply": "Réappliquer maintenant",
+    "done": "Tout est de nouveau en place",
+    "feature": {
+      "swap": "swaps d'items",
+      "palette": "palette",
+      "decals": "decals custom",
+      "maps": "maps",
+      "stats": "API de stats"
+    },
+    "updatedDescription": "Tes mods doivent être reconstruits pour la nouvelle version. Concernés : {{features}}."
+  },
+  "toast": {
+    "applied": "Swap appliqué — relance le jeu pour le voir",
+    "restored": "Item d'origine restauré"
+  },
+  "catalogFromGame": "Liste des produits lue dans ton jeu — les nouvelles saisons apparaissent automatiquement.",
+  "locked": {
+    "bannerTitle_one": "{{count}} item de cette catégorie est verrouillé.",
+    "bannerTitle_other": "{{count}} items de cette catégorie sont verrouillés.",
+    "bannerBody": "Leur fichier est chiffré avec une clé absente de keys.txt : ils ne peuvent pas encore servir dans un swap. Ils se débloquent dès qu'un keys.txt contenant leur clé est importé (Réglages › Fichiers du jeu).",
+    "pickTitle": "Item verrouillé",
+    "pickBody": "{{name}} est chiffré avec une clé absente de keys.txt : il ne peut pas servir dans un swap. Importe un keys.txt plus récent dans Réglages › Fichiers du jeu pour le débloquer."
+  },
+  "noKeys": {
+    "title": "La liste des items a besoin de ton keys.txt",
+    "description": "Rocket League chiffre les fichiers qui listent ses items. Télécharge la liste de clés de la communauté (vérifiée, puis fusionnée) ou importe ton propre keys.txt.",
+    "import": "Importer mon fichier",
+    "download": "Télécharger les clés",
+    "incompleteTitle": "Tes clés n'ouvrent pas la liste des items",
+    "incompleteDescription": "Tu as {{count}} clés, mais aucune n'ouvre le fichier qui liste les items (Coalesced_INT.bin). Retélécharge les clés (deux listes de la communauté, fusionnées) ou importe un keys.txt complet."
+  },
+  "color": {
+    "label": "Couleur",
+    "modes": {
+      "original": "Origine",
+      "paint": "Peinture",
+      "custom": "Personnalisée"
+    },
+    "presets": {
+      "red": "Rouge",
+      "orange": "Orange",
+      "yellow": "Jaune",
+      "green": "Vert",
+      "cyan": "Cyan",
+      "blue": "Bleu",
+      "purple": "Violet",
+      "pink": "Rose",
+      "white": "Blanc"
+    },
+    "hints": {
+      "original": "L'item garde ses couleurs d'origine.",
+      "paint": "Peinture officielle, appliquée là où le jeu peint cet item. Si l'item que tu possèdes est lui-même peint, le jeu peut garder sa peinture.",
+      "custom": "Expérimental : recolore les particules et les couleurs du matériau de l'item. Les couleurs intégrées aux shaders du jeu gardent leur teinte."
+    },
+    "selfHint": "Même item des deux côtés : choisis une peinture ou une couleur pour recolorer l'item que tu possèdes.",
+    "badge": {
+      "custom": "Couleur personnalisée {{hex}}",
+      "paint": "Peinture : {{name}}"
+    },
+    "blendLabel": "Mode",
+    "blends": {
+      "exact": "Couleur exacte",
+      "tint": "Teinte"
+    },
+    "blendHints": {
+      "exact": "L'item prend exactement cette couleur : les couleurs peintes dans ses textures sont d'abord neutralisées (quelques Mo, supprimés avec le swap).",
+      "tint": "Seules les valeurs de couleur de l'item changent : léger et rapide, mais une couleur peinte dans une texture ressort (des jantes dorées deviennent orange en rouge)."
+    },
+    "preview": "Aperçu (à plat, sans éclairage)"
+  },
+  "keysUpdate": {
+    "title_one": "{{count}} item n'est pas lisible avec tes clés",
+    "title_other": "{{count}} items ne sont pas lisibles avec tes clés",
+    "description": "Une mise à jour du jeu a peut-être ajouté des clés : la liste de la communauté les a en général sous quelques jours.",
+    "download": "Mettre à jour les clés",
+    "dismiss": "Masquer jusqu'à la prochaine mise à jour du jeu"
+  }
+}

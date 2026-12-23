@@ -1,0 +1,257 @@
+{
+  "eyebrow": "Jeu",
+  "title": "Multi moddé",
+  "subtitle": "Jouez sur des maps custom entre amis : hébergez ou rejoignez une partie Rocket Plugin via Tailscale, sans Easy Anti-Cheat.",
+  "offlineNote": "Les parties moddées tournent sans Easy Anti-Cheat (mode hors ligne) : chaque joueur a besoin de Tailscale, de BakkesMod avec Rocket Plugin et de la même map. L'app se contente de lancer les outils que vous avez installés : elle n'injecte jamais rien elle-même.",
+  "setup": {
+    "title": "Avant de jouer",
+    "refresh": "Actualiser",
+    "tailscale": {
+      "running": "Connecté en tant que {{name}} — votre adresse : {{ip}}",
+      "notInstalled": "Pas installé : chaque joueur en a besoin pour joindre les autres.",
+      "serviceDown": "Installé, mais son service ne répond pas — lancez Tailscale.",
+      "needsLogin": "Connectez-vous à Tailscale (icône de la barre des tâches) sur ce PC.",
+      "stopped": "Déconnecté — cliquez sur Connect dans le menu Tailscale.",
+      "download": "Télécharger"
+    },
+    "bakkes": {
+      "missing": "Pas installé : Rocket Plugin tourne dans BakkesMod.",
+      "ready": "Installé — l'app le lance pour vous.",
+      "running": "En cours d'exécution.",
+      "noInjector": "Dossier de données trouvé, mais pas BakkesMod.exe : lancez BakkesMod vous-même.",
+      "smartAppControl": "Le Contrôle intelligent des applications de Windows est activé : il bloquera BakkesMod.exe (non signé). Désactivez-le dans Sécurité Windows › Contrôle d'applications et de navigateurs, ou lancez BakkesMod vous-même si Windows le laisse passer."
+    },
+    "rocketPlugin": {
+      "missing": "Pas installé : ajoutez-le depuis le gestionnaire de plugins de BakkesMod.",
+      "loaded": "Installé et chargé.",
+      "notLoaded": "Installé mais pas chargé au démarrage (plugins.cfg) : activez-le dans BakkesMod.",
+      "install": "Installer",
+      "installerOpened": "L'installeur de plugins de BakkesMod est ouvert",
+      "installerHint": "Confirmez l'installation dans sa fenêtre, puis actualisez cette liste."
+    },
+    "rcon": {
+      "label": "Contrôle à distance",
+      "ready": "BakkesMod accepte les commandes Rocket Plugin de cette app (port local {{port}}, mot de passe aléatoire).",
+      "off": "Désactivé : l'app affichera la commande à taper dans la console BakkesMod. Activé automatiquement quand vous hébergez ou rejoignez avec le jeu fermé.",
+      "enable": "Activer",
+      "undo": "Retirer",
+      "done": "Contrôle à distance activé",
+      "restart": "Relancez le jeu pour que BakkesMod le prenne en compte.",
+      "noPlugin": "Le plugin RCON de BakkesMod (RCONPlugin.dll) est absent : réinstallez BakkesMod. En attendant, l'app affiche la commande à taper dans la console BakkesMod."
+    },
+    "game": {
+      "label": "Rocket League",
+      "closed": "Fermé — il sera lancé sans EAC.",
+      "noEac": "Lancé sans EAC.",
+      "eac": "Lancé avec EAC : fermez-le d'abord."
+    },
+    "peers": "Appareils du tailnet ({{count}})",
+    "noPeers": "Aucun autre appareil sur votre tailnet pour l'instant.",
+    "textures": {
+      "label": "Textures des maps custom",
+      "why": "Nécessaires à beaucoup de maps custom, sur le PC de chaque joueur."
+    }
+  },
+  "play": {
+    "checking": "Vérification…",
+    "notReady": "Terminez d'abord la liste de vérification"
+  },
+  "host": {
+    "title": "Héberger une partie",
+    "description": "Choisissez une map et l'arène Labs qu'elle remplace. L'app l'installe (sauf si elle y est déjà), lance le jeu et BakkesMod, ouvre la partie avec Rocket Plugin, puis vous donne un code pour vos amis.",
+    "pickMap": "Choisir une map",
+    "noMaps": "Votre bibliothèque de maps est vide : ajoutez d'abord une map dans Maps.",
+    "target": "Remplace l'arène {{arena}}",
+    "cta": "Héberger",
+    "arena": "Arène remplacée",
+    "alreadyThere": "Déjà installée sur {{arena}} : rien à réécrire.",
+    "willInstall": "Sera installée sur l'arène {{arena}} le temps de la partie.",
+    "arenaShared": "L'arène est dans le code d'invitation : l'app de vos amis utilise la même. Si quelqu'un installe la map à la main, dites-lui laquelle.",
+    "sections": {
+      "map": "Map",
+      "match": "Partie"
+    },
+    "changeMap": "Changer",
+    "arenaHint": "Arène Labs remplacée par votre map",
+    "picker": {
+      "title": "Choisir une map",
+      "description": "Votre bibliothèque de maps. Cliquez sur une map pour la choisir.",
+      "search": "Rechercher une map",
+      "empty": "Aucune map ne correspond."
+    },
+    "mutators": {
+      "title": "Mutateurs",
+      "description": "Comme en match privé : ce qui reste sur Par défaut garde la valeur du jeu.",
+      "reset": "Tout réinitialiser",
+      "done": "Terminé",
+      "default": "Par défaut",
+      "edit": "Modifier",
+      "open": "Choisir les mutateurs",
+      "groups": {
+        "match": "Match",
+        "ball": "Balle",
+        "boost": "Boost & objets",
+        "game": "Arène & voitures",
+        "scoring": "Points",
+        "special": "Modes spéciaux"
+      }
+    },
+    "presets": {
+      "title": "Configurations enregistrées",
+      "save": "Enregistrer",
+      "empty": "Enregistrez la map, l'arène et les options de match pour relancer la même partie en un clic.",
+      "mapMissing": "La map « {{name}} » n'est plus dans votre bibliothèque",
+      "delete": "Supprimer",
+      "confirmDelete": "Cliquez encore pour supprimer",
+      "saved": "Configuration « {{name}} » enregistrée",
+      "saveTitle": "Enregistrer cette configuration",
+      "saveDescription": "Map, arène remplacée et options de match.",
+      "update": "Mettre à jour « {{name}} »",
+      "saveNew": "Enregistrer comme nouvelle",
+      "namePlaceholder": "ex. PingPong 2v2 sur Underpass"
+    },
+    "repairedNote": "Réparée avec le mapping v{{version}} : l'app de vos amis propose la même réparation.",
+    "variant": "Version de la map",
+    "variantHint": "L'app de vos amis installe la même",
+    "variantOriginal": "Original",
+    "variantRepaired": "Réparée v{{version}}"
+  },
+  "join": {
+    "title": "Rejoindre un ami",
+    "description": "Collez le code de l'hôte. L'app vérifie que vous avez la même map et vous propose le téléchargement si besoin ; Rejoindre l'installe ensuite sur l'arène de l'hôte, lance le jeu et BakkesMod, puis se connecte.",
+    "paste": "Coller",
+    "from": "Hébergée par {{host}} ({{address}})",
+    "cta": "Rejoindre",
+    "arenaHint": "Arène choisie par l'hôte",
+    "alreadyThere": "Déjà installée sur {{arena}} : rien à réinstaller.",
+    "inLibrary": "Dans votre bibliothèque ({{name}}) : installée sur {{arena}} quand vous rejoignez.",
+    "missingDownload": "Pas dans votre bibliothèque. Elle est sur bakkesplugins : téléchargez-la d'abord.",
+    "missingImport": "Pas dans votre bibliothèque, et l'hôte l'a importée depuis un fichier : demandez-le-lui, puis importez-le dans Maps.",
+    "download": "Télécharger la map",
+    "downloading": "Téléchargement… {{percent}} %",
+    "downloaded": "« {{name}} » ajoutée à votre bibliothèque",
+    "openMaps": "Ouvrir Maps",
+    "needsRepair": "L'hôte joue cette map réparée avec le mapping v{{version}} : créez la même copie réparée (fichier identique garanti).",
+    "repairUnavailable": "L'hôte a réparé cette map avec le mapping v{{version}}, que votre app n'a pas encore : mettez à jour Project Vanta.",
+    "repair": "Réparer (v{{version}})",
+    "repairedNote": "Réparée comme celle de l'hôte (v{{version}})."
+  },
+  "session": {
+    "role": {
+      "host": "Hôte",
+      "join": "Invité"
+    },
+    "phase": {
+      "installingMap": "Installation de la map",
+      "launchingGame": "Lancement du jeu",
+      "startingBakkes": "Lancement de BakkesMod",
+      "waitingBakkes": "Attente de BakkesMod",
+      "commandSent": "Commande Rocket Plugin envoyée",
+      "manual": "Étape manuelle",
+      "failed": "Échec",
+      "launchInEpic": "Lancer le jeu depuis Epic",
+      "hostInRocketPlugin": "Lancer la partie dans Rocket Plugin"
+    },
+    "stopped": {
+      "manual": "À terminer dans le jeu",
+      "failed": "La session s'est arrêtée"
+    },
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "copy": "Copier",
+    "copied": "Copié",
+    "invite": "Code d'invitation — envoyez-le à vos amis",
+    "hostAddress": "Vos amis se connectent à {{address}} (UDP).",
+    "joinAddress": "Connexion à {{address}}.",
+    "manual": "Tapez ceci dans la console BakkesMod (F6)",
+    "again": "Commande (à taper dans la console BakkesMod s'il ne s'est rien passé)",
+    "hostDone": "Votre partie devrait être en cours de chargement. Changez le mode ou les mutateurs dans la fenêtre de Rocket Plugin si besoin ; vos amis peuvent rejoindre avec le code.",
+    "joinDone": "Vous devriez être en train de charger la partie de l'hôte. Si ça expire, vérifiez que l'hôte est bien en partie et que Tailscale l'affiche en ligne.",
+    "mismatch": "Votre copie de cette map n'est pas exactement le fichier de l'hôte : le jeu peut refuser la connexion (content mismatch). Récupérez le même fichier auprès de l'hôte.",
+    "epic": {
+      "title": "Lancez Rocket League depuis Epic",
+      "hint": "Dans Epic Games Launcher, cliquez sur ⋯ à côté de Rocket League, puis « Lancer sans Anti-Cheat ». L'app prend le relais ensuite (BakkesMod, puis Rocket Plugin)."
+    },
+    "byHand": {
+      "title": "Lancez la partie dans Rocket Plugin",
+      "hint": "Ouvrez la fenêtre Rocket Plugin (sa touche se règle dans BakkesMod → Plugins → Rocket Plugin), choisissez l'arène {{arena}} et vos options, puis Host. Envoyez le code d'invitation à vos amis : leur app installe la même map sur la même arène."
+    },
+    "issue": {
+      "bakkesTitle": "BakkesMod ne s'est pas lancé",
+      "epicTitle": "Epic Games Launcher ne s'est pas ouvert",
+      "bakkesSmartAppControl": "Le Contrôle intelligent des applications de Windows a bloqué BakkesMod.exe (non signé). Il n'a pas de liste d'exceptions : désactivez-le dans Sécurité Windows › Contrôle d'applications et de navigateurs › Paramètres du Contrôle intelligent des applications, puis relancez la session. Sur certaines versions de Windows, il ne peut plus être réactivé sans réinitialiser Windows.",
+      "bakkesBlocked": "Windows a bloqué BakkesMod.exe (stratégie de contrôle des applications ou antivirus). Autorisez-le, ou lancez BakkesMod vous-même : la session continue dès qu'il s'injecte.",
+      "bakkesMissing": "BakkesMod.exe est introuvable dans ses dossiers habituels. Lancez BakkesMod vous-même : la session continue dès qu'il s'injecte.",
+      "bakkesFailed": "Lancez BakkesMod vous-même : la session continue dès qu'il s'injecte. ({{detail}})",
+      "epicNotOpened": "Ouvrez Epic Games Launcher vous-même, puis ⋯ à côté de Rocket League › « Lancer sans Anti-Cheat »."
+    }
+  },
+  "security": {
+    "title": "Restreindre Tailscale au jeu",
+    "intro": "Par défaut, chaque appareil d'un tailnet peut joindre tous les ports des autres. Pour jouer, seul le port de Rocket League est nécessaire : remplacez la politique du tailnet pour que rien d'autre ne passe.",
+    "tips": {
+      "acl": "Dans la console d'administration Tailscale (Access controls), remplacez la politique par celle ci-dessous et mettez le login Tailscale de chaque joueur dans group:rl. Seul l'UDP 7777 entre joueurs est autorisé ; tout le reste est refusé.",
+      "noSsh": "\"ssh\": [] supprime Tailscale SSH. Ne lancez jamais tailscale up --ssh sur un PC de jeu.",
+      "noRoutes": "N'annoncez ni exit node ni routes de sous-réseau : vos amis ne voient alors que votre PC, pas votre réseau local.",
+      "firewall": "Quand Windows pose la question pour Rocket League, autorisez-le sur les réseaux privés uniquement.",
+      "cleanup": "Supprimez l'appareil d'un ami (Machines) quand vous ne jouez plus ensemble, et gardez l'approbation des appareils activée."
+    },
+    "copy": "Copier la politique",
+    "open": "Ouvrir Access controls"
+  },
+  "guide": {
+    "title": "Guide d'installation",
+    "subtitle": "pour vous et vos amis",
+    "steps": {
+      "tailscale": {
+        "title": "Tailscale (chaque joueur)",
+        "link": "Télécharger",
+        "body": "Installez Tailscale et connectez-vous avec un compte perso (Google, Microsoft, GitHub…).\nL'hôte invite les autres depuis la console d'administration : Users → Invite users. Chaque ami accepte avec son propre compte, puis installe Tailscale et s'y connecte.\nL'hôte verrouille le tailnet avec la politique de la section « Restreindre Tailscale au jeu » ci-dessous.\nVérification : chaque PC apparaît dans « Appareils du tailnet » sur cette page, et « tailscale ping <nom du pc> » répond."
+      },
+      "bakkes": {
+        "title": "BakkesMod (chaque joueur)",
+        "link": "Télécharger",
+        "body": "Téléchargez BakkesModSetup.exe depuis la dernière version, installez-le, puis lancez-le une fois : il se met à jour tout seul.\nBakkesMod ne fonctionne que si le jeu tourne sans Easy Anti-Cheat. Avec Epic, ce mode ne se lance que depuis Epic Games Launcher : ⋯ à côté de Rocket League → « Lancer sans Anti-Cheat ». L'app ouvre Epic et prend le relais une fois le jeu lancé.\nAprès une mise à jour de Rocket League, attendez celle de BakkesMod avant de jouer (sa fenêtre indique qu'il n'est pas à jour en attendant)."
+      },
+      "rocketPlugin": {
+        "title": "Rocket Plugin (chaque joueur)",
+        "link": "Page bakkesplugins",
+        "body": "Cliquez sur Installer à côté de Rocket Plugin dans « Avant de jouer » : l'installeur de plugins de BakkesMod s'ouvre et demande de confirmer.\nSinon, ouvrez la page bakkesplugins du plugin et utilisez son bouton Install.\nEn jeu, BakkesMod (F2) → Plugins indique si Rocket Plugin est activé ; sa propre fenêtre a une touche que vous pouvez régler là."
+      },
+      "app": {
+        "title": "Project Vanta (chaque joueur)",
+        "body": "Chaque joueur a besoin de cette app, idéalement dans la même version : elle installe la map, lance tout et transforme le code d'invitation en connexion.\nSur chaque PC, ouvrez cette page une fois : la liste de vérification doit être entièrement verte avant d'héberger ou de rejoindre."
+      },
+      "maps": {
+        "title": "La map",
+        "body": "L'hôte ajoute des maps dans la page Maps (téléchargement bakkesplugins ou import de fichier).\nTout le monde a besoin exactement du même fichier. Maps bakkesplugins : vos amis ont un bouton Télécharger après avoir collé le code. Maps importées : l'hôte envoie le fichier, vos amis l'importent dans Maps.\nL'hôte choisit l'arène Labs que la map remplace. Elle est incluse dans le code d'invitation : l'app de vos amis utilise automatiquement la même arène.\nUne map déjà installée sur cette arène n'est pas réécrite.\nBeaucoup de maps custom ont aussi besoin du pack de textures des maps custom : installez-le depuis Maps ou depuis « Avant de jouer » (chaque joueur)."
+      },
+      "play": {
+        "title": "Jouer",
+        "body": "Hôte : choisissez la map et l'arène, cliquez sur Héberger, lancez le jeu depuis Epic avec « Lancer sans Anti-Cheat » quand c'est demandé, attendez « Commande Rocket Plugin envoyée », puis copiez le code d'invitation et envoyez-le.\nAmis : collez le code, téléchargez la map si c'est proposé, puis cliquez sur Rejoindre et lancez le jeu depuis Epic de la même façon.\nÀ la fermeture du jeu, l'arène d'origine revient (si c'est activé dans les Réglages)."
+      },
+      "trouble": {
+        "title": "En cas de problème",
+        "body": "« À terminer dans le jeu » : ouvrez la console BakkesMod (F6) et collez la commande affichée.\nVos amis n'arrivent pas à se connecter : l'hôte doit déjà être en partie ; le pare-feu Windows doit autoriser Rocket League sur le type de réseau utilisé par Tailscale ; essayez « tailscale ping ».\n« Content mismatch » : ce n'est pas le même fichier de map des deux côtés — récupérez celui de l'hôte."
+      }
+    }
+  },
+  "options": {
+    "manual": "Lancer la partie moi-même dans Rocket Plugin",
+    "manualHint": "L'app installe la map, lance le jeu et BakkesMod et donne le code d'invitation ; vous choisissez tout dans la fenêtre Rocket Plugin puis cliquez sur Host.",
+    "mode": "Mode",
+    "keepMode": "Mode actuel de Rocket Plugin",
+    "players": "Joueurs",
+    "auto": "Auto",
+    "preset": "Preset",
+    "noPreset": "Aucun",
+    "mutators": "Mutateurs",
+    "hint": "Les mutateurs non choisis ici reviennent à leur valeur par défaut. Les presets sont ceux de Rocket Plugin ; les mutateurs choisis ici passent par-dessus.",
+    "presetHint": "Un de vos presets Rocket Plugin"
+  },
+  "tabs": {
+    "host": "Héberger",
+    "join": "Rejoindre",
+    "infos": "Infos"
+  }
+}

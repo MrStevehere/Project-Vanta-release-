@@ -1,0 +1,166 @@
+{
+  "eyebrow": "Arena",
+  "title": "Maps",
+  "subtitle": "Your custom map library. A map replaces a Labs arena; the original is backed up and comes back in one click. Works while the game runs, from the main menu.",
+  "tabs": {
+    "library": "Library",
+    "browse": "Browse"
+  },
+  "actions": {
+    "import": "Import files",
+    "importFolder": "Import folder"
+  },
+  "import": {
+    "filesTitle": "Import maps (.upk, .udk, .zip)",
+    "folderTitle": "Import a folder of maps (e.g. a BakkesMod Workshop folder)",
+    "filter": "Rocket League maps",
+    "dropTitle": "Drop to import",
+    "dropHint": ".upk, .udk, .zip or folders"
+  },
+  "session": {
+    "active": "Installed in game",
+    "offline": "Offline session",
+    "details": "Replaces {{target}} · since {{when}}",
+    "autoRestore": "the stock arena comes back when the game closes",
+    "restore": "Restore stock arena"
+  },
+  "library": {
+    "search": "Search by name, author or tag",
+    "all": "All ({{count}})",
+    "favorites": "Favorites",
+    "dropHint": "Tip: drag & drop files or folders anywhere",
+    "noMatch": "No map matches",
+    "emptyTitle": "Your library is empty",
+    "emptyDescription": "Import .upk/.zip files, a Workshop folder, or download maps from the Browse tab."
+  },
+  "origin": {
+    "imported": "Imported",
+    "bakkesMod": "Workshop folder",
+    "bakkesPlugins": "BakkesPlugins",
+    "lethamyr": "Lethamyr",
+    "other": "Other"
+  },
+  "card": {
+    "installed": "Installed",
+    "favorite": "Favorite",
+    "playOffline": "Play offline",
+    "installHint": "Replace the Labs arena with this map (Underpass by default)",
+    "edit": "Edit",
+    "reveal": "Show in folder",
+    "delete": "Delete",
+    "lastPlayed": "played {{when}}",
+    "added": "added {{when}}",
+    "installHintLive": "Swap now — go back to the main menu first if you are on this arena",
+    "swap": "Swap",
+    "swapped": "Swapped",
+    "playOfflineHint": "Swap and start the game offline, without EAC",
+    "playOfflineRunning": "The game is already running",
+    "replacesHint": "Labs arena this map replaces (change it in Edit)"
+  },
+  "edit": {
+    "title": "Edit map",
+    "name": "Name",
+    "tags": "Tags",
+    "tagsPlaceholder": "rings, training, 1v1…",
+    "target": "Labs arena to replace",
+    "defaultTarget": "Default ({{target}})",
+    "targetHint": "Pick the Labs map you will load from Free Play → Custom training. Underpass works for most maps."
+  },
+  "delete": {
+    "title": "Delete this map?",
+    "description": "{{name}} will be removed from your library.",
+    "warning": "The map files are deleted from the app's library folder. This cannot be undone."
+  },
+  "browse": {
+    "search": "Search BakkesPlugins",
+    "searchPage": "Filter this page",
+    "previous": "Previous page",
+    "next": "Next page",
+    "page": "Page {{page}}",
+    "pageOf": "Page {{page}} / {{total}}",
+    "download": "Download",
+    "openPage": "Open page",
+    "inLibrary": "In library",
+    "showInLibrary": "Show in library",
+    "unknownAuthor": "Unknown author",
+    "externalHint": "Download in your browser, then drop the file here.",
+    "lethamyrNote": "Lethamyr hosts its files on Google Drive, which this app does not download from. Open a map page, download it in your browser, then drag the file into this window.",
+    "empty": "No maps found",
+    "downloads_one": "{{value}} download",
+    "downloads_other": "{{value}} downloads",
+    "rating_one": "★ {{value}} ({{count}} rating)",
+    "rating_other": "★ {{value}} ({{count}} ratings)",
+    "sort": {
+      "downloads": "Most downloaded",
+      "newest": "Newest",
+      "rating": "Top rated",
+      "views": "Most viewed"
+    },
+    "phase": {
+      "download": "Downloading",
+      "verify": "Verifying checksum",
+      "extract": "Extracting",
+      "done": "Done",
+      "failed": "Failed"
+    }
+  },
+  "toast": {
+    "imported_one": "{{count}} map imported",
+    "imported_other": "{{count}} maps imported",
+    "nothingImported": "No map found in what you dropped",
+    "installed": "{{name}} installed — load it from Free Play in the Labs arena",
+    "launched": "{{name}} is ready",
+    "launchedHint": "The game is starting without EAC. The stock arena comes back when you close it.",
+    "downloaded": "{{name}} added to your library",
+    "installedLive": "{{name}} is in place",
+    "restoredLive": "Stock arena is back",
+    "liveHint": "Load the Labs arena from Free Play to play it.",
+    "launchedEpicHint": "In the Epic Games Launcher, click ⋯ next to Rocket League, then \"Launch without Anti-Cheat\". The stock arena comes back when you close the game."
+  },
+  "textures": {
+    "title": "Custom map textures",
+    "ok": "Installed: custom maps show their real textures and skybox.",
+    "partial": "Incomplete ({{present}}/{{total}} files).",
+    "missing": "Not installed.",
+    "why": "Many custom maps need this pack (14 engine files, ~47 MB, from bakkesplugins) or they show missing textures. Everyone playing the map needs it.",
+    "install": "Install the textures",
+    "downloading": "Downloading… {{percent}} %",
+    "installed": "Custom map textures installed",
+    "remove": "Remove",
+    "removed": "Custom map textures removed",
+    "closeGame": "Close the game first"
+  },
+  "repair": {
+    "action": "Repair",
+    "title": "Repair \"{{name}}\"",
+    "description": "Rocket League updates move or rename some arena objects that custom maps reuse (walls, skies, materials); the game then shows a blue and white checkerboard. Repairing re-points those references to where the objects are now.",
+    "latest": "latest",
+    "checking": "Checking the map…",
+    "unsupported": "This map cannot be repaired (compressed or not a UDK map).",
+    "nothing": "Mapping v{{version}} has nothing to fix in this map.",
+    "willFix_one": "Mapping v{{version}} fixes {{count}} reference:",
+    "willFix_other": "Mapping v{{version}} fixes {{count}} references:",
+    "keepNote": "The original file is kept: you can go back to it at any time. The map keeps its name, thumbnail and settings.",
+    "apply": "Repair (v{{version}})",
+    "done": "\"{{name}}\" repaired (v{{version}})",
+    "badgeRepaired": "Repaired v{{version}}",
+    "badgeRepairable": "Repairable",
+    "badgeOutdated": "Repair outdated",
+    "badgeRepairedHint": "Repaired copy in use; the original is kept",
+    "badgeRepairableHint": "Some objects of this map moved in a game update: repair it to fix the checkerboard textures",
+    "versions": "Versions of this map",
+    "original": "Original",
+    "originalDetail": "The map as downloaded or imported (always kept)",
+    "repairedLabel": "Repaired v{{version}}",
+    "repairedDetail_one": "{{count}} reference fixed · {{when}}",
+    "repairedDetail_other": "{{count}} references fixed · {{when}}",
+    "default": "Default",
+    "makeDefault": "Use by default",
+    "deleteCopy": "Delete this repaired copy",
+    "copyDeleted": "Repaired copy v{{version}} deleted",
+    "defaultNote": "The default version is the one Install and Play offline use. You can also pick a version when hosting.",
+    "create": "Create a repaired copy",
+    "redo": "Repair again (v{{version}})",
+    "badgeOriginal": "Original in use"
+  }
+}
