@@ -3,6 +3,7 @@
 
 pub mod base;
 pub mod game;
+pub mod discord;
 
 // engine slice
 pub mod ball;
@@ -91,6 +92,7 @@ pub fn run() {
             if let Some(window) = app.get_webview_window("main") {
                 let _ = window.show();
             }
+            crate::discord::start();
             // Order matters: the game watcher and key ring first, integrity
             // last (it inspects what the other modules restored).
             type Init = fn(&tauri::AppHandle) -> base::AppResult<()>;
