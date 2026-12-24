@@ -2,8 +2,8 @@
 //! the IPC contract.
 
 pub mod base;
-pub mod game;
 pub mod discord;
+pub mod game;
 
 // engine slice
 pub mod ball;

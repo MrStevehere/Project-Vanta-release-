@@ -38,14 +38,16 @@ fn main() {
         let parent = props::find(&tags, "Parent")
             .and_then(|p| p.as_i32(&body.data))
             .map(|i| {
-                project_vanta_lib::upk::tables::object_name(i, &pkg.imports, &pkg.exports).to_string()
+                project_vanta_lib::upk::tables::object_name(i, &pkg.imports, &pkg.exports)
+                    .to_string()
             });
         println!("  MIC {} parent={:?}", e.object_name, parent);
         for list in ["VectorParameterValues", "ScalarParameterValues"] {
             let Some(arr) = props::find(&tags, list) else {
                 continue;
             };
-            let n = project_vanta_lib::upk::reader::read_i32(&body.data, arr.value_pos).unwrap_or(0);
+            let n =
+                project_vanta_lib::upk::reader::read_i32(&body.data, arr.value_pos).unwrap_or(0);
             let mut at = arr.value_pos + 4;
             for _ in 0..n {
                 let Ok((param, next)) = props::walk(&body.data, at, &pkg.names) else {

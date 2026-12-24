@@ -1,8 +1,4 @@
-use discord_rich_presence::{
-    activity,
-    DiscordIpc,
-    DiscordIpcClient,
-};
+use discord_rich_presence::{activity, DiscordIpc, DiscordIpcClient};
 
 const APPLICATION_ID: &str = "1585422621783232707";
 const LOGO_KEY: &str = "vanta_logo_png";

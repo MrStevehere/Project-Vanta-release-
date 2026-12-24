@@ -264,7 +264,10 @@ pub const RETENTION_DAYS: u64 = 30;
 
 /// App log files other than today's (the one being written stays).
 fn removable_app_logs(dir: &Path) -> Vec<LogFileInfo> {
-    let today = format!("project-vanta.log.{}", chrono::Utc::now().format("%Y-%m-%d"));
+    let today = format!(
+        "project-vanta.log.{}",
+        chrono::Utc::now().format("%Y-%m-%d")
+    );
     list(LogSource::App, dir)
         .into_iter()
         .filter(|f| f.name != today)
@@ -319,7 +322,10 @@ mod tests {
         )
         .unwrap();
         assert_eq!(l.level, LogLevel::Info);
-        assert_eq!(l.target.as_deref(), Some("project_vanta_lib::maps::session"));
+        assert_eq!(
+            l.target.as_deref(),
+            Some("project_vanta_lib::maps::session")
+        );
         assert_eq!(l.message, "leftover map files removed");
         let w = parse_app_line("2026-09-27T08:52:43Z  WARN x::y: could not: persist").unwrap();
         assert_eq!(
