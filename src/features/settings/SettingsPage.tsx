@@ -201,7 +201,7 @@ export function SettingsPage() {
           <RestoreStockField />
         </Card>
 
-        <Card icon={Sparkles} title={t("appearance.title")}>
+               <Card icon={Sparkles} title={t("appearance.title")}>
           <Field label={t("appearance.language")} description={t("appearance.languageHint")}>
             <Segmented
               aria-label={t("appearance.language")}
@@ -211,6 +211,19 @@ export function SettingsPage() {
               options={[
                 { value: "en", label: "English", icon: <Languages /> },
                 { value: "fr", label: "Français" },
+              ]}
+            />
+          </Field>
+          <Field label={t("appearance.theme")} description={t("appearance.themeHint")}>
+            <Segmented
+              aria-label={t("appearance.theme")}
+              size="sm"
+              value={cfg?.uiTheme ?? "default"}
+              onValueChange={(uiTheme) => patch({ uiTheme })}
+              options={[
+                { value: "default", label: t("appearance.themeDefault") },
+                { value: "christmas", label: t("appearance.themeChristmas") },
+                { value: "nebula", label: t("appearance.themeNebula") },
               ]}
             />
           </Field>
@@ -234,7 +247,6 @@ export function SettingsPage() {
             />
           </Field>
         </Card>
-
         <Card icon={Wand2} title={t("automation.title")}>
           <Field label={t("automation.reapply")} description={t("automation.reapplyHint")}>
             <Switch

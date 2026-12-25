@@ -5,7 +5,16 @@ export type FxQuality = "off" | "low" | "high";
 /** Three accent colours driving both the aurora shader and CSS tokens. */
 export type AccentTriplet = readonly [string, string, string];
 
-export const DEFAULT_ACCENTS: AccentTriplet = ["#ff2a2a", "#5ec8ff", "#ffcc00"];
+/** UI appearance presets (Settings → Appearance → Theme). */
+export type UiThemeId = "default" | "christmas" | "nebula";
+
+export const THEME_ACCENTS: Record<UiThemeId, AccentTriplet> = {
+default: ["#ff2a2a", "#5ec8ff", "#ffcc00"],
+  christmas: ["#ff1a2e", "#ffd000", "#00e676"],
+  nebula: ["#5b4dff", "#3d8bfd", "#a855f7"],
+};
+
+export const DEFAULT_ACCENTS: AccentTriplet = THEME_ACCENTS.default;
 
 interface FxState {
   quality: FxQuality;

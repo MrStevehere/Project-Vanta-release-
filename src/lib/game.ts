@@ -17,6 +17,7 @@ export const appConfigSchema = z.object({
   locale: localeSchema,
   fxQuality: fxQualitySchema,
   fxPauseWhenGameFocused: z.boolean(),
+  uiTheme: z.string().default("default"),
   autoReapplyAfterUpdate: z.boolean(),
   restoreMapsOnGameExit: z.boolean(),
   /** `playerId` tells the tracker which player is you. The personal edition

@@ -163,7 +163,7 @@
       "restore": "Every change is backed up and can be undone (Settings › Restore the stock game).",
       "affiliation": "Project Vanta is a fan-made tool, not affiliated with or endorsed by Psyonix or Epic Games."
     },
-    "risk": "Modifying game files goes against the game's terms of use. Use it at your own risk: the authors are not responsible for any action taken on your account.",
+    "risk": "Third party mods are not supported by Psyonix. This means that no matter how low the chances of getting a resrtiction are, they are never zero",
     "accept": "I understand and accept",
     "continue": "Continue",
     "done": "Done",

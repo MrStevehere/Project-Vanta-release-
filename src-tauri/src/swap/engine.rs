@@ -134,8 +134,16 @@ pub fn apply_with_id(app: &AppHandle, req: &SwapRequest, id: &str) -> AppResult<
     Ok(ActiveSwap {
         id: id.to_string(),
         request: req.clone(),
-        owned_label: owned.label_fr.clone(),
-        wanted_label: wanted.label_fr.clone(),
+        owned_label: if owned.label_en.is_empty() {
+            owned.label_fr.clone()
+        } else {
+            owned.label_en.clone()
+        },
+        wanted_label: if wanted.label_en.is_empty() {
+            wanted.label_fr.clone()
+        } else {
+            wanted.label_en.clone()
+        },
         target_package: owned.package.clone(),
         source_package,
         painted: paint.is_some(),

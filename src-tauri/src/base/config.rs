@@ -85,6 +85,10 @@ impl TrackerConfig {
     }
 }
 
+fn default_ui_theme() -> String {
+    "default".into()
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq)]
 #[serde(rename_all = "camelCase", default)]
 pub struct AppConfig {
@@ -94,6 +98,9 @@ pub struct AppConfig {
     pub fx_quality: FxQuality,
     /// Pause the WebGL layer while Rocket League is the foreground window.
     pub fx_pause_when_game_focused: bool,
+    /// UI colour / mood theme: "default" | "christmas" | "nebula".
+    #[serde(default = "default_ui_theme")]
+    pub ui_theme: String,
     /// Rebuild swaps / palette / decals automatically after a game update.
     pub auto_reapply_after_update: bool,
     /// Put the stock map back when the game exits after an offline session.
@@ -114,6 +121,7 @@ impl Default for AppConfig {
             locale: Locale::En,
             fx_quality: FxQuality::High,
             fx_pause_when_game_focused: true,
+            ui_theme: "default".into(),
             auto_reapply_after_update: true,
             restore_maps_on_game_exit: true,
             tracker: TrackerConfig::default(),
@@ -134,6 +142,7 @@ pub struct AppConfigPatch {
     pub locale: Option<Locale>,
     pub fx_quality: Option<FxQuality>,
     pub fx_pause_when_game_focused: Option<bool>,
+    pub ui_theme: Option<String>,
     pub auto_reapply_after_update: Option<bool>,
     pub restore_maps_on_game_exit: Option<bool>,
     pub tracker: Option<TrackerConfig>,
@@ -160,6 +169,9 @@ impl AppConfig {
         }
         if let Some(v) = patch.fx_quality {
             self.fx_quality = v;
+        }
+        if let Some(v) = patch.ui_theme {
+            self.ui_theme = v;
         }
         if let Some(v) = patch.fx_pause_when_game_focused {
             self.fx_pause_when_game_focused = v;

@@ -14,6 +14,7 @@ import { Sidebar } from "./Sidebar";
 import { TitleBar } from "./TitleBar";
 import { UpdateDialog } from "./UpdateDialog";
 import { WelcomeDialog } from "./WelcomeDialog";
+import { SnowOverlay } from "@/components/fx/SnowOverlay";
 
 export function AppShell() {
   const { t } = useTranslation();
@@ -43,6 +44,7 @@ export function AppShell() {
   return (
     <div className="flex h-full flex-col">
       <AuroraCanvas />
+      <SnowOverlay />
       <div className="grain" aria-hidden />
       <FxBridge />
       {focusMode ? null : <TitleBar />}

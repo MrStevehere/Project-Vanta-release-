@@ -1,11 +1,11 @@
 import { useEffect } from "react";
 import { useConfig, useGameStatus } from "@/lib/game";
 import { setLocale } from "@/lib/i18n";
-import { useFx } from "@/stores/fx";
+import { THEME_ACCENTS, type UiThemeId, useFx } from "@/stores/fx";
 
 /**
  * Keeps the visual layer in sync with the rest of the app:
- * - quality + locale from the persisted config,
+ * - quality + locale + theme from the persisted config,
  * - pause while Rocket League has focus (if enabled),
  * - pause while the window is hidden/minimised.
  */
@@ -13,11 +13,19 @@ export function FxBridge() {
   const { data: config } = useConfig();
   const { data: game } = useGameStatus();
   const setQuality = useFx((s) => s.setQuality);
+  const setAccents = useFx((s) => s.setAccents);
   const setPaused = useFx((s) => s.setPaused);
 
   useEffect(() => {
     if (config) setQuality(config.fxQuality);
   }, [config?.fxQuality, config, setQuality]);
+
+  useEffect(() => {
+    if (!config?.uiTheme) return;
+    const id = config.uiTheme as UiThemeId;
+    const accents = THEME_ACCENTS[id];
+    if (accents) setAccents(accents);
+  }, [config?.uiTheme, config, setAccents]);
 
   useEffect(() => {
     if (config) setLocale(config.locale);
