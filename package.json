@@ -1,7 +1,7 @@
 {
   "name": "project-vanta",
   "private": true,
-  "version": "0.4.5",
+  "version": "0.4.6",
   "description": "Project Vanta — Rocket League customisation without injection: item swaps, custom decals, ball, palettes, Workshop maps, presets and a match tracker.",
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/yourname/Project-Vanta",

@@ -3310,7 +3310,7 @@ dependencies = [
 
 [[package]]
 name = "project-vanta"
-version = "0.4.5"
+version = "0.4.6"
 dependencies = [
  "aes",
  "base64 0.22.1",
