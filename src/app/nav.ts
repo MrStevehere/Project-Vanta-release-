@@ -2,6 +2,7 @@ import {
   Activity,
   Brush,
   Clapperboard,
+  Download,
   Gamepad2,
   House,
   Layers,
@@ -173,7 +174,14 @@ export const NAV: readonly NavItem[] = [
       "ballchasing",
     ],
   },
-  {
+    {
+    to: "/updates",
+    labelKey: "nav.updates",
+    icon: Download,
+    section: "system",
+    keywords: ["updates", "update", "version", "changelog", "release"],
+  }, 
+ {
     to: "/extras",
     labelKey: "nav.extras",
     icon: Puzzle,

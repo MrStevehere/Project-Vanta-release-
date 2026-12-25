@@ -12,7 +12,6 @@ import {
   KeyRound,
   Languages,
   RefreshCcw,
-  RefreshCw,
   ScrollText,
   Settings,
   ShieldCheck,
@@ -38,7 +37,6 @@ import {
   useSetInstallDir,
   useUpdateConfig,
 } from "@/lib/game";
-import { useUi } from "@/stores/ui";
 import { useExportDiagnostics, useKeysStatus } from "./api";
 import { RestoreStockField } from "./components/RestoreStock";
 
@@ -69,7 +67,6 @@ export function SettingsPage() {
   const info = useAppInfo();
   const keys = useKeysStatus();
   const keysActions = useKeysActions();
-  const requestUpdateCheck = useUi((st) => st.requestUpdateCheck);
   const update = useUpdateConfig();
   const setDir = useSetInstallDir();
   const diagnostics = useExportDiagnostics();
@@ -292,19 +289,6 @@ export function SettingsPage() {
         </Card>
 
         <Card icon={Cpu} title={t("about.title")}>
-          <Field label={t("about.version")}>
-            <span className="font-mono text-sm tabular-nums text-fg-muted">
-              {info.data ? `v${info.data.version}${info.data.debug ? " · dev" : ""}` : "…"}
-            </span>
-            {__VANTA_PERSONAL__ ? (
-              <span className="text-xs text-fg-subtle">{t("personal:noUpdates")}</span>
-            ) : (
-              <Button size="sm" variant="secondary" onClick={requestUpdateCheck}>
-                <RefreshCw />
-                {t("about.checkUpdates")}
-              </Button>
-            )}
-          </Field>
           <Field label={t("about.data")} description={info.data?.dataDir}>
             <Button
               size="sm"

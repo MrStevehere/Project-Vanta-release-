@@ -92,7 +92,7 @@ pub fn run() {
             if let Some(window) = app.get_webview_window("main") {
                 let _ = window.show();
             }
-            crate::discord::start();
+
             // Order matters: the game watcher and key ring first, integrity
             // last (it inspects what the other modules restored).
             type Init = fn(&tauri::AppHandle) -> base::AppResult<()>;
@@ -119,6 +119,7 @@ pub fn run() {
                     tracing::error!(module = name, %err, "module init failed");
                 }
             }
+            crate::discord::start(handle.clone());
             // 3D preview models (stateless: caches live in `models/`).
             if let Err(err) = models::init(handle) {
                 tracing::error!(module = "models", %err, "module init failed");

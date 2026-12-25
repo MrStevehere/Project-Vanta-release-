@@ -1,6 +1,6 @@
 [package]
 name = "project-vanta"
-version = "0.4.6"
+version = "0.4.7"
 description = "Rocket League customisation — file-based, injection-free, local-first"
 authors = ["Project Vanta"]
 license = "GPL-3.0-or-later"

@@ -14,9 +14,8 @@ import { notify } from "@/components/ui/toast";
 import { Tooltip } from "@/components/ui/tooltip";
 import { cn } from "@/lib/cn";
 import { useGameStatus } from "@/lib/game";
-import { useFx } from "@/stores/fx";
 import { type Palette, type PaletteDraft, type Rgb, STOCK_ID } from "./api";
-import { ACCENT_COLUMNS, auroraFrom, normalize, PICKER_ROWS, PRIMARY_COLUMNS } from "./colors";
+import { ACCENT_COLUMNS, normalize, PICKER_ROWS, PRIMARY_COLUMNS } from "./colors";
 import { ColorEditor } from "./components/ColorEditor";
 import { Generators } from "./components/Generators";
 import { PaletteLibrary } from "./components/PaletteLibrary";
@@ -52,8 +51,7 @@ export function PalettePage() {
   const apply = useApplyPalette();
   const restore = useRestorePalette();
   const remove = useDeletePalette();
-  const setAccents = useFx((s) => s.setAccents);
-  const resetAccents = useFx((s) => s.resetAccents);
+
 
   const [draft, setDraft] = useState<PaletteDraft | null>(null);
   const [selectedId, setSelectedId] = useState<string | null>(null);
@@ -103,11 +101,8 @@ export function PalettePage() {
     load(active ?? stock.data);
   }, [stock.data, palettes.data, activeId, draft]);
 
-  // The aurora takes the palette's most vivid colours while editing.
-  useEffect(() => {
-    if (draft) setAccents(auroraFrom(draft.primaryBlue, draft.primaryOrange, draft.accent));
-  }, [draft, setAccents]);
-  useEffect(() => () => resetAccents(), [resetAccents]);
+  
+  // useEffect(() => () => resetAccents(), [resetAccents]);
 
   const current = useMemo(() => (draft ? draft[FIELD[team]] : []), [draft, team]);
   const stockColors = stock.data ? stock.data[FIELD[team]] : [];

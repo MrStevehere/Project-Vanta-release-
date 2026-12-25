@@ -240,6 +240,20 @@ export function HomePage() {
           />
         </GlassCard>
       </section>
+      {/* Welcome */}
+      <motion.div
+        initial={{ opacity: 0, y: 12 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.7, delay: 0.2 }}
+        className="pt-8 text-center"
+      >
+        <h2 className="text-3xl font-semibold tracking-tight text-fg">
+          Welcome to Vanta.
+        </h2>
+        <p className="mt-2 text-lg text-fg-muted">
+          Ready to play?
+        </p>
+      </motion.div>
     </Page>
   );
 }
