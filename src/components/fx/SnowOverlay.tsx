@@ -38,7 +38,7 @@ export function SnowOverlay() {
       Array.from({ length: 18 }, (_, i) => ({
         left: `${6 + ((i * 31) % 88)}%`,
         top: `${8 + ((i * 19) % 70)}%`,
-        color: ["#ff3b4a", "#2ee56a", "#ffd34e", "#5ec8ff"][i % 4],
+        color: ["#ff3b4a", "#2ee56a", "#ffd34e", "#5ec8ff"][i % 4] ?? "#ff3b4a",
         delay: `${(i % 6) * 0.4}s`,
       })),
     [],
